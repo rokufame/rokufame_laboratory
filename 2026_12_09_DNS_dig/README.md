@@ -12,7 +12,7 @@ IP アドレスは時々変わり、一定ではない。時間も毎回ずれ�
 
 ## やったこと
 
-Ubuntu 24.04 で `dig google.com` を4回打った。
+`dig google.com` を4回打った。
 
 `dig` は DNS サーバーに IP アドレスを尋ねるコマンドで、答えのほかに TTL（その答えをあと何秒キャッシュしてよいか）と、問い合わせにかかった時間（Query time）も表示してくれる。
 
@@ -25,7 +25,7 @@ Ubuntu 24.04 で `dig google.com` を4回打った。
 | 3 | 23:22:46 | 288 | 192.178.226.x | 26 msec |
 | 4 | 23:22:54 | 280 | 192.178.226.x | 0 msec |
 
-答えたサーバーは4回とも `127.0.0.53`（Ubuntu の中で動いている systemd-resolved）。
+答えたサーバーは4回とも `127.0.0.53`（systemd-resolved）。
 
 <details>
 <summary>dig の出力（ANSWER SECTION と下の情報）</summary>
